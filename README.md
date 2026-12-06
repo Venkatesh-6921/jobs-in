@@ -125,6 +125,23 @@ errors, and the coverage number.
    the case where one site writes `NSC` and another writes
    `National Seeds Corporation`.
 
+## Sources
+
+| Source | Read from | What it adds |
+| --- | --- | --- |
+| sarkariresult.com | listing pages | central and state posts; the richest single feed |
+| freejobalert.com | listing pages | state and central posts, with notification PDFs |
+| govtjobguru.in | listing pages | a smaller set |
+| indgovtjobs.in | Blogger feed | closing date and vacancy count already in the headline |
+
+Adding one is about ten lines — see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+**One honest caveat.** `sarkariresult.com` answers `403` to Python's TLS stack from
+GitHub's runners, while answering `200` to `curl` from the same machine and the
+same user agent. Rather than impersonate a browser's TLS handshake to get around
+that, the daily run records the failure in `latest.json` and carries on with the
+other three sources. Run the CLI locally and you get all four.
+
 ## Coverage
 
 The number is published, not hidden. If a source breaks, the next commit says
@@ -133,14 +150,14 @@ so.
 <!-- stats:start -->
 | | |
 | --- | --- |
-| Live vacancies | **86** |
-| With a closing date | **82** (95.3%) |
-| With a vacancy count | **80** |
-| With a direct recruiter link | **82** |
-| Duplicates merged | **13** |
-| Expired rows dropped | **6** |
+| Live vacancies | **111** |
+| With a closing date | **104** (93.7%) |
+| With a vacancy count | **99** |
+| With a direct recruiter link | **107** |
+| Duplicates merged | **31** |
+| Expired rows dropped | **23** |
 
-Last refreshed: `2026-12-06T17:19:24+00:00`
+Last refreshed: `2026-12-06T17:12:24+00:00`
 <!-- stats:end -->
 
 This table is rewritten by the daily refresh from `data/jobs.json`, so it
