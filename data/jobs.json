@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-06T17:16:09+00:00",
+  "generated": "2026-12-06T17:19:24+00:00",
   "count": 86,
   "with_closing_date": 82,
   "closing_date_coverage_pct": 95.3,
@@ -17,7 +17,7 @@
   "source_errors": {
    "sarkariresult": "HTTP 403"
   },
-  "elapsed_seconds": 75.3
+  "elapsed_seconds": 82.6
  },
  "jobs": [
   {
