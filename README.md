@@ -78,23 +78,27 @@ errors, and the coverage number.
 ```json
 {
   "meta": {
-    "generated": "2026-12-06T17:12:24+00:00",
-    "count": 111,
-    "with_closing_date": 104,
-    "closing_date_coverage_pct": 93.7,
-    "fetched": 165,
-    "duplicates_merged": 31,
-    "dropped_expired": 23,
+    "generated": "2026-12-06T17:23:51+00:00",
+    "count": 86,
+    "with_closing_date": 82,
+    "closing_date_coverage_pct": 95.3,
+    "fetched": 105,
+    "duplicates_merged": 13,
+    "dropped_expired": 6,
     "sources": {
-      "sarkariresult": 60,
+      "sarkariresult": 0,
       "freejobalert": 60,
       "govtjobguru": 11,
       "indgovtjobs": 34
-    }
+    },
+    "source_errors": { "sarkariresult": "HTTP 403" }
   },
   "jobs": [ { "id": "…", "title": "…", "last_date": "2026-12-11", "…": "…" } ]
 }
 ```
+
+Those numbers move every day — `data/latest.json` is the canonical copy, and the
+coverage block below is regenerated from it.
 
 | Field | Notes |
 | --- | --- |
@@ -150,15 +154,15 @@ so.
 <!-- stats:start -->
 | | |
 | --- | --- |
-| Live vacancies | **86** |
-| With a closing date | **82** (95.3%) |
-| With a vacancy count | **79** |
-| With a direct recruiter link | **82** |
-| Duplicates merged | **13** |
-| Expired rows dropped | **6** |
-| Sources reached | freejobalert 60, govtjobguru 11, indgovtjobs 34, sarkariresult 0 |
+| Live vacancies | **111** |
+| With a closing date | **104** (93.7%) |
+| With a vacancy count | **99** |
+| With a direct recruiter link | **107** |
+| Duplicates merged | **31** |
+| Expired rows dropped | **23** |
+| Sources reached | freejobalert 60, govtjobguru 11, indgovtjobs 34, sarkariresult 60 |
 
-Last refreshed: `2026-12-06T17:23:51+00:00`
+Last refreshed: `2026-12-06T17:12:24+00:00`
 <!-- stats:end -->
 
 This table is rewritten by the daily refresh from `data/jobs.json`, so it
