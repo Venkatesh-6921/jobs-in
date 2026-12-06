@@ -99,6 +99,10 @@ class Fetcher:
         self._lock = threading.Lock()
         self._last_hit: dict[str, float] = {}
         self._robots: dict[str, tuple[float, list[tuple[str, bool]]]] = {}
+        # Why the last request produced nothing. A run report that says "no
+        # response" cannot be acted on; "HTTP 403" can.
+        self.last_status: int | None = None
+        self.last_error: str = ""
         self._client = httpx.Client(
             headers={
                 "User-Agent": USER_AGENT,
@@ -157,6 +161,7 @@ class Fetcher:
     def get(self, url: str, *, headers: dict | None = None) -> httpx.Response | None:
         """GET with retries. Returns None when every attempt failed."""
         if not url or not url.startswith(("http://", "https://")):
+            self.last_status, self.last_error = None, "bad url"
             return None
 
         parsed = urlparse(url)
@@ -165,24 +170,32 @@ class Fetcher:
         if self.respect_robots:
             rules = self._robots_for(parsed.scheme, host)
             if rules and not _robots_allows(rules, parsed.path or "/"):
+                self.last_status, self.last_error = None, "blocked by robots.txt"
                 return None
 
+        self.last_status, self.last_error = None, "no attempt"
         for attempt in range(self.retries + 1):
             self._wait_for_host(host)
             try:
                 response = self._client.get(url, headers=headers)
-            except (httpx.HTTPError, OSError):
+            except (httpx.HTTPError, OSError) as exc:
+                self.last_error = f"{type(exc).__name__}: {exc}"[:160]
                 time.sleep(0.8 * (attempt + 1))
                 continue
 
+            self.last_status = response.status_code
+
             # Back off on the codes that mean "slow down", not "wrong request".
             if response.status_code in (429, 500, 502, 503, 504):
+                self.last_error = f"HTTP {response.status_code}"
                 time.sleep(1.0 * (attempt + 1))
                 continue
 
             if response.status_code >= 400:
+                self.last_error = f"HTTP {response.status_code}"
                 return None
 
+            self.last_error = ""
             return response
 
         return None
@@ -194,5 +207,8 @@ class Fetcher:
             return ""
         content = response.content[:MAX_BYTES]
         encoding = response.encoding or "utf-8"
-        return content.decode(encoding, errors="replace")
+        body = content.decode(encoding, errors="replace")
+        if not body.strip():
+            self.last_error = f"HTTP {response.status_code}, empty body"
+        return body
 

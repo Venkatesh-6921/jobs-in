@@ -69,7 +69,7 @@ class Source:
         """Fetch this source's listing and return its rows."""
         html = fetcher.text(self.listing_url)
         if not html:
-            self.error = "no response"
+            self.error = fetcher.last_error or "no response"
             return []
         rows, rejected = parse_anchors(
             html, self.listing_url, self.path_pattern, self.name, limit
