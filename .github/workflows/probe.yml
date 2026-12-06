@@ -1,7 +1,8 @@
 name: probe
 
-# Temporary diagnostic: is sarkariresult.com blocking the runner's IP, or only
-# its user agent? Delete this file once the answer is recorded.
+# Temporary diagnostic: curl gets 200 from the runner but httpx gets 403 on the
+# same IP, so something about the client is being fingerprinted. Delete once the
+# answer is recorded.
 
 on:
   workflow_dispatch:
@@ -10,22 +11,48 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Which user agents get through?
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install -e ".[dev]" h2
+
+      - name: Which client shape gets through?
         run: |
-          URL=https://www.sarkariresult.com/
-          probe() {
-            label="$1"; ua="$2"
-            code=$(curl -sS -o /tmp/body -w "%{http_code}" -A "$ua" --max-time 25 "$URL" || echo "ERR")
-            size=$(wc -c < /tmp/body 2>/dev/null || echo 0)
-            echo "--- $label"
-            echo "status=$code bytes=$size"
-            head -c 160 /tmp/body 2>/dev/null | tr -d '\0' | tr '\n' ' '
-            echo
+          python - <<'PY'
+          import httpx
+
+          URL = "https://www.sarkariresult.com/"
+          BROWSER = (
+              "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/131.0 Safari/537.36 "
+              "(+jobs-in open dataset; contact via GitHub)"
+          )
+
+          variants = {
+              "A: full headers, http1": dict(headers={
+                  "User-Agent": BROWSER,
+                  "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.8",
+                  "Accept-Language": "en-IN,en;q=0.9",
+              }),
+              "B: ua only": dict(headers={"User-Agent": BROWSER}),
+              "C: curl-like": dict(headers={"User-Agent": "curl/8.5.0"}),
+              "D: no headers": dict(headers={}),
+              "E: full headers, http2": dict(http2=True, headers={
+                  "User-Agent": BROWSER,
+                  "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.8",
+                  "Accept-Language": "en-IN,en;q=0.9",
+              }),
+              "F: ua only, http2": dict(http2=True, headers={"User-Agent": BROWSER}),
           }
-          probe "browser UA + suffix" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 (+jobs-in open dataset; contact via GitHub)"
-          probe "plain browser UA" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-          probe "honest bot UA" "jobs-in/0.1"
-          probe "curl default" "curl/8.5.0"
-          echo "--- robots.txt"
-          curl -sS -o /tmp/robots -w "status=%{http_code}\n" --max-time 25 https://www.sarkariresult.com/robots.txt || true
-          head -c 300 /tmp/robots
+
+          for label, kwargs in variants.items():
+              try:
+                  with httpx.Client(follow_redirects=True, timeout=25, **kwargs) as c:
+                      r = c.get(URL)
+                  print(f"{label:<28} status={r.status_code} bytes={len(r.content)} http={r.http_version}")
+              except Exception as exc:  # noqa: BLE001
+                  print(f"{label:<28} {type(exc).__name__}: {exc}")
+          PY
