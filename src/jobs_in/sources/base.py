@@ -14,7 +14,7 @@ from urllib.parse import urljoin, urlparse
 
 from ..fetch import Fetcher
 from ..models import RawJob
-from ..parse import headline, vacancies_from_headline
+from ..parse import find_last_date, headline, vacancies_from_headline
 
 # Words that mean "this is site chrome, not a vacancy".
 _CHROME = re.compile(
@@ -143,6 +143,83 @@ def parse_anchors(
                 url=url,
                 source=source_name,
                 vacancies=count,
+            )
+        )
+        if len(rows) >= limit:
+            break
+
+    return rows, rejected
+
+
+# Roundup pages ("07 December 2026 Closing Govt Jobs") arrive through a feed as
+# if they were vacancies. They are an index, not a job, and publishing one would
+# be a wrong row in the dataset.
+_AGGREGATE = re.compile(
+    r"\b(?:\d{1,2}\s+[a-z]+\s+\d{4}\s+)?(?:closing|upcoming|latest|all)\s+"
+    r"(?:govt|government|state)\s+jobs\b",
+    re.IGNORECASE,
+)
+
+
+def parse_feed(
+    payload: str,
+    path_pattern: re.Pattern[str],
+    source_name: str,
+    limit: int,
+    *,
+    require_date: bool = False,
+) -> tuple[list[RawJob], int]:
+    """Parse an Atom/JSON syndication feed into rows.
+
+    A feed is nicer than a listing page: it is meant to be read by machines, it
+    carries the full headline, and it does not change shape when the site
+    restyles. Used where a site publishes one.
+
+    `require_date` is for a feed whose real posts always publish their closing
+    date in the headline while its index pages never do. That difference is a
+    better filter than any wording rule, and it means the listing needs no
+    detail fetch at all.
+    """
+    import json
+
+    try:
+        data = json.loads(payload)
+    except ValueError:
+        return [], 0
+
+    entries = data.get("feed", {}).get("entry", [])
+    rows: list[RawJob] = []
+    seen: set[str] = set()
+    rejected = 0
+
+    for entry in entries:
+        links = entry.get("link", [])
+        url = next((link.get("href", "") for link in links if link.get("rel") == "alternate"), "")
+        if not url or url in seen:
+            continue
+        if path_pattern and not path_pattern.search(urlparse(url).path):
+            continue
+        seen.add(url)
+
+        raw_title = " ".join(str(entry.get("title", {}).get("$t", "")).split())
+        count = vacancies_from_headline(raw_title)
+        title = headline(raw_title)
+        last_date = find_last_date(raw_title)
+
+        if require_date and last_date is None:
+            rejected += 1
+            continue
+        if _AGGREGATE.search(raw_title) or is_junk(title):
+            rejected += 1
+            continue
+
+        rows.append(
+            RawJob(
+                title=title,
+                url=url,
+                source=source_name,
+                vacancies=count,
+                last_date=last_date,
             )
         )
         if len(rows) >= limit:

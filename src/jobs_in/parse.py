@@ -61,6 +61,15 @@ _VACANCIES = [
 # aggregator listing pages — without it, most rows lose their count.
 _PAREN_VACANCY = r"\(\s*([\d,]{2,7})\s*(?:posts?|vacanc(?:y|ies))\s*\)"
 
+# The same count, written out in prose: "Apply Online for 24 Posts",
+# "Apply Online 200 Posts", "Recruitment of 1393 Posts". Up to four words may sit
+# between the number and the noun, so "15 Nurse & Scientific Officer Posts" reads
+# as 15. A year in the headline cannot be mistaken for the count, because the
+# value is checked against _YEAR_LIKE afterwards.
+_BARE_VACANCY = (
+    r"\b([\d,]{2,7})\s+(?:[A-Za-z&.\-]+\s+){0,4}(?:posts?|vacanc(?:y|ies))\b"
+)
+
 _WS = re.compile(r"\s+")
 _TAGS = re.compile(r"<[^>]+>")
 
@@ -183,24 +192,29 @@ def find_vacancies(text: str) -> int | None:
 
 
 def vacancies_from_headline(title: str) -> int | None:
-    """Read a count out of a listing headline: "(5,431 Vacancy)".
+    """Read a count out of a listing headline: "(5,431 Vacancy)" or "for 24 Posts".
 
     Separate from `find_vacancies` on purpose. A headline has exactly one job in
-    it, so a parenthesised count is safe there. The same pattern inside a full
-    page would match a sidebar listing of a different job.
+    it, so a count in the title cannot belong to a neighbouring article the way a
+    number in a page body can.
     """
     if not title:
         return None
-    match = re.search(_PAREN_VACANCY, clean(title), flags=re.IGNORECASE)
-    if not match:
-        return None
-    digits = match.group(1).replace(",", "")
-    if not digits.isdigit():
-        return None
-    value = int(digits)
-    if value in _YEAR_LIKE or not (1 <= value <= 500_000):
-        return None
-    return value
+    text = clean(title)
+
+    for pattern in (_PAREN_VACANCY, _BARE_VACANCY):
+        match = re.search(pattern, text, flags=re.IGNORECASE)
+        if not match:
+            continue
+        digits = match.group(1).replace(",", "")
+        if not digits.isdigit():
+            continue
+        value = int(digits)
+        if value in _YEAR_LIKE or not (1 <= value <= 500_000):
+            continue
+        return value
+
+    return None
 
 
 def is_expired(last_date: date | None, today: date, max_age_days: int = 30,

@@ -78,14 +78,19 @@ errors, and the coverage number.
 ```json
 {
   "meta": {
-    "generated": "2026-12-05T18:41:05+00:00",
-    "count": 72,
-    "with_closing_date": 68,
-    "closing_date_coverage_pct": 94.4,
-    "fetched": 91,
-    "duplicates_merged": 13,
-    "dropped_expired": 6,
-    "sources": { "sarkariresult": 34, "freejobalert": 31, "govtjobguru": 7 }
+    "generated": "2026-12-06T17:12:24+00:00",
+    "count": 111,
+    "with_closing_date": 104,
+    "closing_date_coverage_pct": 93.7,
+    "fetched": 165,
+    "duplicates_merged": 31,
+    "dropped_expired": 23,
+    "sources": {
+      "sarkariresult": 60,
+      "freejobalert": 60,
+      "govtjobguru": 11,
+      "indgovtjobs": 34
+    }
   },
   "jobs": [ { "id": "…", "title": "…", "last_date": "2026-12-11", "…": "…" } ]
 }
@@ -105,16 +110,17 @@ errors, and the coverage number.
 
 ## How it works
 
-1. **Listing pass** — each source's index page is parsed for job anchors. Exam
-   results, admit cards, syllabus pages and other housekeeping are dropped
-   before they can reach the data (over 200 rejected on a typical run, zero real
-   vacancies lost).
-2. **Detail pass** — every row that is missing a date or a count is fetched from
-   its own page. This is the step that produces the coverage number: a listing
-   headline rarely says when applications close, but the vacancy page does.
+1. **Listing pass** — each source's index page, or its syndication feed where one
+   exists, is parsed for job rows. Exam results, admit cards, syllabus pages and
+   other housekeeping are dropped before they can reach the data (over 300
+   rejected on a typical run, zero real vacancies lost).
+2. **Detail pass** — every row that is still missing a date or a count is fetched
+   from its own page. This is the step that produces the coverage number: a
+   listing headline rarely says when applications close, but the vacancy page
+   does. A feed that puts the closing date in the headline skips this entirely.
 3. **Placement** — state and union territory are inferred from the headline and
    the employer, never from the page body (a national post lists every state).
-4. **Merge** — the same post on three sites becomes one row, matched on
+4. **Merge** — the same post on four sites becomes one row, matched on
    closing date, distinctive shared words, vacancy count and employer — including
    the case where one site writes `NSC` and another writes
    `National Seeds Corporation`.
@@ -127,14 +133,14 @@ so.
 <!-- stats:start -->
 | | |
 | --- | --- |
-| Live vacancies | **66** |
-| With a closing date | **62** (93.9%) |
-| With a vacancy count | **58** |
-| With a direct recruiter link | **62** |
-| Duplicates merged | **5** |
-| Expired rows dropped | **0** |
+| Live vacancies | **111** |
+| With a closing date | **104** (93.7%) |
+| With a vacancy count | **99** |
+| With a direct recruiter link | **107** |
+| Duplicates merged | **31** |
+| Expired rows dropped | **23** |
 
-Last refreshed: `2026-12-06T17:14:21+00:00`
+Last refreshed: `2026-12-06T17:12:24+00:00`
 <!-- stats:end -->
 
 This table is rewritten by the daily refresh from `data/jobs.json`, so it
