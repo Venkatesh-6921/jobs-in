@@ -1,0 +1,17 @@
+{
+ "generated": "2026-12-06T16:40:47+00:00",
+ "count": 96,
+ "with_closing_date": 89,
+ "closing_date_coverage_pct": 92.7,
+ "fetched": 131,
+ "kept": 96,
+ "duplicates_merged": 18,
+ "dropped_expired": 17,
+ "sources": {
+  "sarkariresult": 60,
+  "freejobalert": 60,
+  "govtjobguru": 11
+ },
+ "source_errors": {},
+ "elapsed_seconds": 131.5
+}
