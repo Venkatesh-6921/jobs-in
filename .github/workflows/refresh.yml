@@ -1,0 +1,61 @@
+name: refresh
+
+# Rebuild the dataset once a day and commit it. 01:30 UTC is 07:00 in India.
+on:
+  schedule:
+    - cron: "30 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -e .
+
+      - name: Collect
+        run: python -m jobs_in.cli --out data --limit 60 --verbose
+
+      - name: Guard against an empty run
+        # A source that breaks silently must not wipe the published dataset.
+        run: |
+          python - <<'PY'
+          import json, sys
+          meta = json.load(open("data/latest.json", encoding="utf-8"))
+          print(f"{meta['count']} jobs, {meta['closing_date_coverage_pct']}% dated")
+          if meta["count"] < 10:
+              sys.exit("refusing to commit a dataset smaller than 10 jobs")
+          if meta["fetched"] == 0:
+              sys.exit("refusing to commit: every source failed")
+          PY
+
+      - name: Update the README coverage block
+        run: python scripts/update_readme.py
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data README.md
+          if git diff --cached --quiet; then
+            echo "no change today"
+            exit 0
+          fi
+          meta=$(python -c "import json;m=json.load(open('data/latest.json'));print(f\"{m['count']} jobs, {m['closing_date_coverage_pct']}% dated\")")
+          git commit -m "data: refresh ($meta)"
+          git push
