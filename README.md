@@ -156,6 +156,7 @@ so.
 | With a direct recruiter link | **107** |
 | Duplicates merged | **31** |
 | Expired rows dropped | **23** |
+| Sources reached | freejobalert 60, govtjobguru 11, indgovtjobs 34, sarkariresult 60 |
 
 Last refreshed: `2026-12-06T17:12:24+00:00`
 <!-- stats:end -->

@@ -46,6 +46,13 @@ def render(jobs: list[dict], meta: dict) -> str:
         ("Expired rows dropped", f"**{meta.get('dropped_expired', 0)}**"),
     ]
 
+    # Per-source counts, so a source that goes quiet is visible here and not only
+    # in latest.json. A run header that hides this is how a dataset rots.
+    sources = meta.get("sources") or {}
+    if sources:
+        reached = ", ".join(f"{name} {count}" for name, count in sorted(sources.items()))
+        rows.append(("Sources reached", reached))
+
     lines = [
         BEGIN,
         "| | |",

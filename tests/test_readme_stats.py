@@ -25,6 +25,7 @@ META = {
     "closing_date_coverage_pct": 50.0,
     "duplicates_merged": 3,
     "dropped_expired": 2,
+    "sources": {"sarkariresult": 0, "freejobalert": 24},
 }
 
 
@@ -52,3 +53,11 @@ def test_replaces_only_the_marked_region() -> None:
 def test_appends_when_markers_are_missing() -> None:
     out = replace_block("just a readme", "BLOCK")
     assert out == "just a readme\n\nBLOCK\n"
+
+
+def test_per_source_counts_are_shown() -> None:
+    """A silent source must be visible in the README, not only in latest.json."""
+    block = render(JOBS, META)
+    row = next(line for line in block.splitlines() if "Sources reached" in line)
+    assert "freejobalert 24" in row
+    assert "sarkariresult 0" in row
