@@ -127,14 +127,14 @@ so.
 <!-- stats:start -->
 | | |
 | --- | --- |
-| Live vacancies | **96** |
-| With a closing date | **89** (92.7%) |
-| With a vacancy count | **83** |
-| With a direct recruiter link | **92** |
-| Duplicates merged | **18** |
-| Expired rows dropped | **17** |
+| Live vacancies | **66** |
+| With a closing date | **62** (93.9%) |
+| With a vacancy count | **58** |
+| With a direct recruiter link | **62** |
+| Duplicates merged | **5** |
+| Expired rows dropped | **0** |
 
-Last refreshed: `2026-12-06T16:40:47+00:00`
+Last refreshed: `2026-12-06T17:02:49+00:00`
 <!-- stats:end -->
 
 This table is rewritten by the daily refresh from `data/jobs.json`, so it
