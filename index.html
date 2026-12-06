@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jobs-in — government job vacancies, dated</title>
+<meta name="description" content="Live Indian government job vacancies as one dated, deduplicated list. Closing dates, vacancy counts and the page that carries the notice. Open data, rebuilt every day.">
+<meta name="theme-color" content="#F4F1E8">
+<link rel="canonical" href="https://venkatesh-6921.github.io/jobs-in/">
+<link rel="icon" href="web/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="jobs-in">
+<meta property="og:title" content="jobs-in — government job vacancies, dated">
+<meta property="og:description" content="Four Indian job boards, merged into one list. The closing date, the number of posts, and the page that carries the notice.">
+<meta property="og:url" content="https://venkatesh-6921.github.io/jobs-in/">
+<meta property="og:image" content="https://venkatesh-6921.github.io/jobs-in/web/og.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Libre+Franklin:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="web/app.css">
+</head>
+<body>
+<a class="skip-link" href="#vacancies">Skip to vacancies</a>
+
+<header class="topbar">
+  <div class="wrap topbar__inner">
+    <a class="brand" href="./" aria-label="jobs-in, home">
+      <svg class="brand__mark" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false">
+        <rect x="0.75" y="0.75" width="18.5" height="18.5" fill="none" stroke="currentColor" stroke-width="1.5"></rect>
+        <rect class="brand__seal" x="9" y="9" width="7" height="7"></rect>
+      </svg>
+      <span class="brand__name">jobs-in</span>
+    </a>
+    <nav class="topbar__nav" aria-label="Elsewhere">
+      <a href="#data">Data</a>
+      <a href="https://github.com/Venkatesh-6921/jobs-in">GitHub</a>
+    </nav>
+  </div>
+</header>
+<div class="wrap"><div class="rule-double" aria-hidden="true"></div></div>
+
+<div class="wrap issue">
+  <p class="issue__date"><time id="dateline">–</time></p>
+  <p class="issue__fresh" id="freshness">Opening the dataset…</p>
+</div>
+
+<main>
+  <noscript>
+    <p class="wrap noscript">This page needs JavaScript to filter and open vacancies. The dataset itself is plain JSON: <a href="data/jobs.json">data/jobs.json</a>.</p>
+  </noscript>
+
+  <div class="wrap masthead">
+    <div class="masthead__lead">
+      <h1>Government vacancies, with the closing date attached.</h1>
+    </div>
+    <div class="masthead__aside">
+      <p class="standfirst"><span id="liveCount">–</span> live posts from four Indian job boards, merged into one list: the date each application closes, the number of posts, and the page that carries the notice.</p>
+      <form class="search" role="search" id="searchForm">
+        <svg class="search__icon" width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <circle cx="9" cy="9" r="6.25"></circle>
+          <path d="m13.6 13.6 3.4 3.4"></path>
+        </svg>
+        <label class="sr-only" for="q">Search vacancies</label>
+        <input id="q" name="q" type="search" placeholder="Post, department or state" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <kbd class="search__key" aria-hidden="true">/</kbd>
+      </form>
+    </div>
+  </div>
+
+  <section class="wrap rail" aria-labelledby="railTitle">
+    <div class="rail__head">
+      <h2 id="railTitle">Closing soon</h2>
+      <p class="rail__summary" id="railSummary">Reading dates…</p>
+    </div>
+    <div class="rail__days" id="railDays" role="group" aria-label="Filter by closing date"></div>
+  </section>
+
+  <div class="controls">
+    <div class="wrap controls__inner">
+      <label class="select">
+        <span class="select__label">State</span>
+        <select id="stateFilter">
+          <option value="">All states</option>
+        </select>
+      </label>
+      <label class="select">
+        <span class="select__label">Sort</span>
+        <select id="sort">
+          <option value="closing">Closing soonest</option>
+          <option value="vacancies">Most vacancies</option>
+          <option value="title">Title A–Z</option>
+        </select>
+      </label>
+      <button class="textbtn controls__clear" id="clearFilters" type="button" hidden>Clear filters</button>
+    </div>
+  </div>
+
+  <section class="wrap results" id="vacancies" aria-labelledby="resultTitle" tabindex="-1">
+    <div class="listhead">
+      <h2 id="resultTitle">Vacancies</h2>
+      <p class="listhead__meta" id="resultMeta"></p>
+    </div>
+    <div class="chips" id="chips" hidden></div>
+
+    <div class="loading" id="loading">
+      <div class="loading__track" aria-hidden="true"><span class="loading__bar"></span></div>
+      <p class="loading__text">Reading the dataset…</p>
+    </div>
+
+    <div class="notice" id="error" hidden>
+      <h3 class="notice__title">The dataset could not be loaded.</h3>
+      <p class="notice__body">The page reads <code>data/jobs.json</code> from this repository. Nothing was drawn from a cache or guessed.</p>
+      <p class="notice__detail" id="errorDetail"></p>
+      <div class="notice__actions">
+        <button class="btn btn--primary" id="retry" type="button">Try again</button>
+        <a class="btn" href="data/jobs.json">Open the raw JSON</a>
+      </div>
+    </div>
+
+    <div class="notice" id="empty" hidden>
+      <h3 class="notice__title">No vacancies match those filters.</h3>
+      <p class="notice__body">Try a broader search, another state, or clear everything and start from the full list.</p>
+      <div class="notice__actions">
+        <button class="btn btn--primary" id="emptyClear" type="button">Clear filters</button>
+      </div>
+    </div>
+
+    <ol class="jobs" id="jobs" aria-label="Vacancies" hidden></ol>
+    <p class="results__count" id="shownCount" aria-live="polite"></p>
+  </section>
+
+  <section class="wrap data" id="data" aria-labelledby="dataTitle">
+    <div class="data__lead">
+      <h2 id="dataTitle">The same list, as data.</h2>
+      <p class="data__body">Every row on this page is in one JSON file, with the coverage numbers beside it. No key, no signup, no scraping. Rebuilt by GitHub Actions every morning at 07:00 IST.</p>
+      <ul class="datalinks">
+        <li><a href="data/jobs.json">jobs.json</a><span id="sizeJobs">–</span></li>
+        <li><a href="data/jobs.csv">jobs.csv</a><span>one row per post</span></li>
+        <li><a href="data/latest.json">latest.json</a><span>coverage and source health</span></li>
+      </ul>
+      <p class="data__proof"><span id="proofTests">108</span> tests · MIT licence · <a href="https://github.com/Venkatesh-6921/jobs-in#readme">README</a></p>
+    </div>
+    <div class="term">
+      <div class="term__bar">
+        <span class="term__label">curl</span>
+        <button class="term__copy" id="copyCurl" type="button">Copy</button>
+      </div>
+      <pre class="term__body" id="termBody"><code><span class="t-cmd">curl -s https://raw.githubusercontent.com/Venkatesh-6921/jobs-in/main/data/latest.json</span></code></pre>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__about">
+      <p class="footer__brand">jobs-in</p>
+      <p>An open index of Indian government vacancies. Built by <a href="https://github.com/Venkatesh-6921">Maragada Venkatesh</a>.</p>
+    </div>
+    <div>
+      <h3>Sources</h3>
+      <ul class="sources" id="sourceList"><li>Reading…</li></ul>
+    </div>
+    <div>
+      <h3>This page</h3>
+      <ul class="sources sources--plain">
+        <li><span>Last refresh</span><span id="footTime">–</span></li>
+        <li><span>Closing dates</span><span id="footCoverage">–</span></li>
+        <li><span>Duplicates merged</span><span id="footMerged">–</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer__legal">
+    <p>Not affiliated with any government body. Listings are read from public job boards; always confirm the details on the official notification before you apply.</p>
+    <p><a href="https://github.com/Venkatesh-6921/jobs-in">Source</a> · <a href="https://github.com/Venkatesh-6921/jobs-in/blob/main/LICENSE">MIT</a></p>
+  </div>
+</footer>
+
+<dialog class="panel" id="panel" aria-labelledby="panelTitle">
+  <div class="panel__sheet">
+    <header class="panel__bar">
+      <p class="panel__source"><span class="panel__dot" aria-hidden="true"></span><span id="panelSource">–</span></p>
+      <button class="panel__close" id="panelClose" type="button" aria-label="Close vacancy">
+        <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="m5 5 10 10M15 5 5 15"></path>
+        </svg>
+      </button>
+    </header>
+    <div class="panel__body" tabindex="-1">
+      <h2 class="panel__title" id="panelTitle"></h2>
+      <p class="panel__org" id="panelOrg"></p>
+
+      <dl class="facts">
+        <div class="fact fact--wide">
+          <dt>Closing date</dt>
+          <dd>
+            <span class="fact__date" id="panelDate">–</span>
+            <span class="fact__left" id="panelLeft"></span>
+          </dd>
+        </div>
+        <div class="fact">
+          <dt>Vacancies</dt>
+          <dd id="panelVacancies">–</dd>
+        </div>
+        <div class="fact">
+          <dt>State</dt>
+          <dd id="panelState">–</dd>
+        </div>
+        <div class="fact fact--wide">
+          <dt>Last checked</dt>
+          <dd id="panelChecked">–</dd>
+        </div>
+      </dl>
+
+      <div class="panel__actions">
+        <a class="btn btn--primary" id="panelApply" href="#" target="_blank" rel="noopener">Open vacancy page</a>
+        <a class="btn" id="panelNotice" href="#" target="_blank" rel="noopener" hidden>Notification page</a>
+      </div>
+
+      <p class="panel__note">jobs-in links to the listing it read. Check the official notification for eligibility, fees and the exact deadline before you apply.</p>
+
+      <div class="panel__foot">
+        <button class="textbtn" id="copyJson" type="button">Copy JSON</button>
+        <code class="panel__id" id="panelId"></code>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@7.1.0/dist/fuse.min.js" integrity="sha384-P/y/5cwqUn6MDvJ9lCHJSaAi2EoH3JSeEdyaORsQMPgbpvA+NvvUqik7XH2YGBjb" crossorigin="anonymous" defer></script>
+<script src="web/app.js" defer></script>
+</body>
+</html>

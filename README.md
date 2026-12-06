@@ -11,6 +11,10 @@ sources, refreshed every day.
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/downloads/)
 [![MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
+**[Browse the vacancies →](https://venkatesh-6921.github.io/jobs-in/)** — the same
+list as a page you can filter by state and closing date. Static HTML that reads
+`data/jobs.json` from this repository; no build step.
+
 ## Use the data
 
 No install, no key, no signup:

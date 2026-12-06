@@ -1,0 +1,18 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "index.html",
+          "web/og.html"
+        ],
+        "createdAt": "2026-12-06T18:31:06.086Z",
+        "reason": "Documented in DESIGN.md: the page is a printed employment notice, so paper stock is the subject, not a default surface"
+      }
+    ]
+  }
+}
