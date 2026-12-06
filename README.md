@@ -134,7 +134,7 @@ so.
 | Duplicates merged | **5** |
 | Expired rows dropped | **0** |
 
-Last refreshed: `2026-12-06T17:05:34+00:00`
+Last refreshed: `2026-12-06T17:14:21+00:00`
 <!-- stats:end -->
 
 This table is rewritten by the daily refresh from `data/jobs.json`, so it
