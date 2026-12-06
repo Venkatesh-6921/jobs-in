@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T17:02:49+00:00",
+ "generated": "2026-12-06T17:05:34+00:00",
  "count": 66,
  "with_closing_date": 62,
  "closing_date_coverage_pct": 93.9,
@@ -13,7 +13,7 @@
   "govtjobguru": 11
  },
  "source_errors": {
-  "sarkariresult": "no response"
+  "sarkariresult": "HTTP 403"
  },
- "elapsed_seconds": 70.3
+ "elapsed_seconds": 70.4
 }
