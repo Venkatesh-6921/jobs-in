@@ -1,0 +1,31 @@
+name: probe
+
+# Temporary diagnostic: is sarkariresult.com blocking the runner's IP, or only
+# its user agent? Delete this file once the answer is recorded.
+
+on:
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Which user agents get through?
+        run: |
+          URL=https://www.sarkariresult.com/
+          probe() {
+            label="$1"; ua="$2"
+            code=$(curl -sS -o /tmp/body -w "%{http_code}" -A "$ua" --max-time 25 "$URL" || echo "ERR")
+            size=$(wc -c < /tmp/body 2>/dev/null || echo 0)
+            echo "--- $label"
+            echo "status=$code bytes=$size"
+            head -c 160 /tmp/body 2>/dev/null | tr -d '\0' | tr '\n' ' '
+            echo
+          }
+          probe "browser UA + suffix" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 (+jobs-in open dataset; contact via GitHub)"
+          probe "plain browser UA" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          probe "honest bot UA" "jobs-in/0.1"
+          probe "curl default" "curl/8.5.0"
+          echo "--- robots.txt"
+          curl -sS -o /tmp/robots -w "status=%{http_code}\n" --max-time 25 https://www.sarkariresult.com/robots.txt || true
+          head -c 300 /tmp/robots
