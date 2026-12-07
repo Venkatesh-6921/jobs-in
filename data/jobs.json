@@ -1,89 +1,25 @@
 {
  "meta": {
-  "generated": "2026-12-06T17:23:51+00:00",
-  "count": 86,
-  "with_closing_date": 82,
-  "closing_date_coverage_pct": 95.3,
-  "fetched": 105,
-  "kept": 86,
-  "duplicates_merged": 13,
-  "dropped_expired": 6,
+  "generated": "2026-12-07T10:12:51+00:00",
+  "count": 87,
+  "with_closing_date": 79,
+  "closing_date_coverage_pct": 90.8,
+  "fetched": 107,
+  "kept": 87,
+  "duplicates_merged": 15,
+  "dropped_expired": 5,
   "sources": {
    "sarkariresult": 0,
    "freejobalert": 60,
-   "govtjobguru": 11,
-   "indgovtjobs": 34
+   "govtjobguru": 16,
+   "indgovtjobs": 31
   },
   "source_errors": {
    "sarkariresult": "HTTP 403"
   },
-  "elapsed_seconds": 84.7
+  "elapsed_seconds": 89.0
  },
  "jobs": [
-  {
-   "id": "201ed30eb387",
-   "title": "BEML ITI Trainee Recruitment 2026",
-   "organization": "Government of India",
-   "state": "All India",
-   "state_code": "",
-   "vacancies": 44,
-   "qualification": "",
-   "last_date": "2026-12-06",
-   "apply_url": "https://www.indgovtjobs.in/2026/11/beml-iti-trainee-recruitment.html",
-   "notice_url": "https://www.indgovtjobs.in/2026/11/beml-iti-trainee-recruitment.html",
-   "source": "indgovtjobs",
-   "first_seen": null,
-   "updated": "2026-12-06",
-   "description": ""
-  },
-  {
-   "id": "53eef894f9c9",
-   "title": "DVC Executive Trainee Recruitment 2026 through GATE 2025",
-   "organization": "Government of India",
-   "state": "All India",
-   "state_code": "",
-   "vacancies": 108,
-   "qualification": "",
-   "last_date": "2026-12-06",
-   "apply_url": "https://www.indgovtjobs.in/2026/11/dvc-executive-trainee-recruitment.html",
-   "notice_url": "https://www.indgovtjobs.in/2026/11/dvc-executive-trainee-recruitment.html",
-   "source": "indgovtjobs",
-   "first_seen": null,
-   "updated": "2026-12-06",
-   "description": ""
-  },
-  {
-   "id": "8d9f9b9de256",
-   "title": "PRSU Faculty Recruitment 2026",
-   "organization": "Government of India",
-   "state": "All India",
-   "state_code": "",
-   "vacancies": 187,
-   "qualification": "",
-   "last_date": "2026-12-06",
-   "apply_url": "https://www.indgovtjobs.in/2026/12/prsu-faculty-recruitment.html",
-   "notice_url": "https://www.indgovtjobs.in/2026/12/prsu-faculty-recruitment.html",
-   "source": "indgovtjobs",
-   "first_seen": null,
-   "updated": "2026-12-06",
-   "description": ""
-  },
-  {
-   "id": "592d93cb6012",
-   "title": "SSC Stenographer Grade C Recruitment 2026",
-   "organization": "Government of India",
-   "state": "All India",
-   "state_code": "",
-   "vacancies": 320,
-   "qualification": "",
-   "last_date": "2026-12-06",
-   "apply_url": "https://ssc.gov.in/",
-   "notice_url": "https://govtjobguru.in/jobs/ssc-stenographer-grade-c-recruitment-2026/",
-   "source": "govtjobguru",
-   "first_seen": null,
-   "updated": "2026-12-06",
-   "description": "SSC Stenographer Grade C Recruitment 2026 - Apply Online for 320 Posts (Last Date Extended) Skip to content SSC Stenographer Grade C Recruitment 2026 – Apply Online for 320 Posts (Last Date Extended) Last Updated: 06 December 2026 Latest Update: Last Date Extended Author: Govt Job Guru Team SSC Stenographer Grade C LDCE Online Form 2026 : The Staff Selection Commission has published the recruitmen"
-  },
   {
    "id": "7a0185aad0e2",
    "title": "Bank of Baroda 837 Professionals Online Form 2026",
@@ -97,8 +33,24 @@
    "notice_url": "https://www.freejobalert.com/articles/bob-recruitment-2026-senior-relationship-manager-3078340",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "Bank of Baroda Professionals Recruitment 2026 Last Date Extended – Apply Online for 837 WMS Department Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz "
+  },
+  {
+   "id": "e761d528171d",
+   "title": "Greater Chennai Corporation Staff Nurse Recruitment 2026",
+   "organization": "Government of India",
+   "state": "Tamil Nadu",
+   "state_code": "TN",
+   "vacancies": 130,
+   "qualification": "",
+   "last_date": "2026-12-07",
+   "apply_url": "https://chennaicorporation.gov.in",
+   "notice_url": "https://govtjobguru.in/jobs/greater-chennai-corporation-staff-nurse-recruitment-2026/",
+   "source": "govtjobguru",
+   "first_seen": null,
+   "updated": "2026-12-07",
+   "description": "Greater Chennai Corporation Staff Nurse Recruitment 2026 – Apply for 130 Posts Skip to content Greater Chennai Corporation Staff Nurse Recruitment 2026 – Apply for 130 Posts Last Updated: 28 November 2026 Latest Update: Updated Author: Govt Job Guru Team Greater Chennai Corporation Staff Nurse Application Form 2026 : The Greater Chennai Corporation - Chennai City Urban Health Mission has published"
   },
   {
    "id": "200c0b652ef5",
@@ -113,7 +65,7 @@
    "notice_url": "https://www.indgovtjobs.in/2026/11/kathak-kendra-recruitment.html",
    "source": "indgovtjobs",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": ""
   },
   {
@@ -129,7 +81,7 @@
    "notice_url": "https://www.indgovtjobs.in/2026/11/nabard-project-associate-recruitment.html",
    "source": "indgovtjobs",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": ""
   },
   {
@@ -145,7 +97,7 @@
    "notice_url": "https://www.freejobalert.com/articles/eil-associate-engineer-recruitment-2026-3084464",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "EIL Associate Engineer Recruitment 2026 - Apply Online for 87 Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabus St"
   },
   {
@@ -161,7 +113,7 @@
    "notice_url": "https://www.freejobalert.com/articles/pilbs-recruitment-2026-apply-online-for-60-operation-theatre-technician-professor-and-more-posts-3086616",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "PILBS Recruitment 2026 – Apply Online for 60 Operation Theatre Technician, Professor and More Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Car"
   },
   {
@@ -177,24 +129,24 @@
    "notice_url": "https://www.freejobalert.com/articles/bhel-recruitment-2026-fitter-electrician-3085255",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "BHEL Recruitment 2026: 40 Vacancies, Apply Online FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabus States FreeJobAlert "
   },
   {
-   "id": "237c30985243",
+   "id": "a2207e3fc2f9",
    "title": "KRIBHCO GET Recruitment 2026",
-   "organization": "Government of India",
+   "organization": "Krishak Bharati Cooperative Limited (KRIBHCO)",
    "state": "All India",
    "state_code": "",
    "vacancies": null,
    "qualification": "",
    "last_date": "2026-12-10",
-   "apply_url": "https://www.indgovtjobs.in/2026/11/kribhco-get-recruitment.html",
+   "apply_url": "https://recruitmentcell-kribhco.thinkexam.com/",
    "notice_url": "https://www.indgovtjobs.in/2026/11/kribhco-get-recruitment.html",
    "source": "indgovtjobs",
    "first_seen": null,
-   "updated": "2026-12-06",
-   "description": ""
+   "updated": "2026-12-07",
+   "description": "KRIBHCO GET Recruitment 2026 - Apply Online Graduate Engineer Trainee Posts | Last Date 10-12-2026 skip to main | skip to sidebar No Exam Jobs Employment News Menu Home Govt Jobs Railway Jobs Bank Jobs PSU Jobs Fresher Jobs Graduate Jobs State Govt Jobs Government Jobs Bank Jobs Railway Jobs Public Sector Company Jobs 10th 12th Pass Govt Jobs Employment News State wise Govt Jobs Degree Govt Jobs E"
   },
   {
    "id": "8ed66ee63685",
@@ -209,7 +161,7 @@
    "notice_url": "https://www.freejobalert.com/articles/manipur-police-recruitment-2026-2698-constable-si-and-other-posts-3079176",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "Manipur Police Recruitment 2026 - 2698 Constable, SI and Other Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabus S"
   },
   {
@@ -225,7 +177,7 @@
    "notice_url": "https://www.indgovtjobs.in/2026/11/manit-non-teaching-recruitment.html",
    "source": "indgovtjobs",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": ""
   },
   {
@@ -241,7 +193,7 @@
    "notice_url": "https://www.freejobalert.com/articles/dsssb-recruitment-2026-apply-online-for-mts-junior-engineer-posts-3079318",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "DSSSB MTS Recruitment 2026: Apply Online for 1,260 MTS and Junior Engineer Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Ke"
   },
   {
@@ -257,7 +209,7 @@
    "notice_url": "https://www.freejobalert.com/articles/edcil-recruitment-2026-pgt-teacher-computer-science-teacher-3084266",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "EdCIL Recruitment 2026: 40 Computer Science/ICT & Mathematics Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabus St"
   },
   {
@@ -273,7 +225,7 @@
    "notice_url": "https://www.freejobalert.com/articles/exim-bank-recruitment-2026-apply-online-for-120-management-trainee-and-manager-posts-3080153",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "Exim Bank Recruitment 2026 - Apply Online for 120 Management Trainee & Manager Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answe"
   },
   {
@@ -289,7 +241,7 @@
    "notice_url": "https://www.freejobalert.com/articles/rrc-nr-recruitment-2026-act-apprentice-3079404",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "Railway RRC NR Apprentice Recruitment 2026 Out for 4,651 Posts, Apply Online FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Sy"
   },
   {
@@ -305,7 +257,7 @@
    "notice_url": "https://www.indgovtjobs.in/2026/12/vmmc-safdarjung-hospital-junior.html",
    "source": "indgovtjobs",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": ""
   },
   {
@@ -321,7 +273,7 @@
    "notice_url": "https://www.freejobalert.com/articles/iocl-apprentice-recruitment-2026-3079245",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "IOCL Apprentice Recruitment 2026 – Apply Online for 500 Technician Apprentice, Trade Apprentice and More Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Qui"
   },
   {
@@ -337,7 +289,7 @@
    "notice_url": "https://www.indgovtjobs.in/2026/11/nstl-drdo-apprentice-recruitment.html",
    "source": "indgovtjobs",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": ""
   },
   {
@@ -353,7 +305,7 @@
    "notice_url": "https://www.freejobalert.com/articles/sbi-manager-security-deputy-manager-security-recruitment-2026-3078308",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "SBI SO IT Security Officer Recruitment 2026 Last Date Extended at sbi.bank.in – Apply Online for 60 Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Adm"
   },
   {
@@ -369,40 +321,24 @@
    "notice_url": "https://www.indgovtjobs.in/2026/11/aiims-bilaspur-faculty-recruitment.html",
    "source": "indgovtjobs",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": ""
   },
   {
-   "id": "d4d2df1b8087",
-   "title": "Oil India Various Posts Online Form 2026",
-   "organization": "Oil India",
+   "id": "270414981272",
+   "title": "NHM South 24 Parganas Recruitment 2026",
+   "organization": "Government of India",
    "state": "All India",
    "state_code": "",
-   "vacancies": 32,
-   "qualification": "",
-   "last_date": "2026-12-14",
-   "apply_url": "https://cdn.digialm.com/EForms/configuredHtml/1258/101869/cLS13NVBAyZXSMfBYd/Index.html",
-   "notice_url": "https://www.freejobalert.com/articles/oil-india-executive-recruitment-2026-3073913",
-   "source": "freejobalert",
-   "first_seen": null,
-   "updated": "2026-12-06",
-   "description": "Oil India Executive Recruitment 2026 – Apply Online for 32 Superintending Research Scientist, Senior Officer and More Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest J"
-  },
-  {
-   "id": "3f405d9bb9ec",
-   "title": "GSPHC Graduate Apprentice Online Form 2026",
-   "organization": "Gujarat State Police Housing Corporation Limited",
-   "state": "Gujarat",
-   "state_code": "GJ",
-   "vacancies": 24,
+   "vacancies": 153,
    "qualification": "",
    "last_date": "2026-12-15",
-   "apply_url": "https://gsphc.gujarat.gov.in/ViewewFile?getEncryptCouchID=GamF8BtNpOM9Bnm69fZPbIeVZ-6UhSsTXvck1UCuvJnNlPPTyyiM8Q%3D%3D&getEncryptRevID=yNZfrZeX5vVS7y-RF-8wR48E2SiGif3KOGnGbjxh42bfoIPw5FRdEA%3D%3D&FileName=RPeOU7Qg%207srWGI7BJPqbA%3D%3D",
-   "notice_url": "https://www.freejobalert.com/articles/gsphc-graduate-apprentice-recruitment-2026-3087690",
-   "source": "freejobalert",
+   "apply_url": "https://www.wbhealth.gov.in/",
+   "notice_url": "https://govtjobguru.in/jobs/nhm-south-24-parganas-recruitment-2026/",
+   "source": "govtjobguru",
    "first_seen": null,
-   "updated": "2026-12-06",
-   "description": "GSPHC Graduate Apprentice Recruitment 2026 – Apply Online for 24 Civil, Electrical and General Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Ca"
+   "updated": "2026-12-07",
+   "description": "NHM South 24 Parganas Recruitment 2026 - Apply Online for 153 Staff Nurse & Other Posts Skip to content NHM South 24 Parganas Recruitment 2026 – Apply Online for 153 Staff Nurse & Other Posts Last Updated: 07 December 2026 Latest Update: Updated Author: Govt Job Guru Team NHM South 24 Parganas Online Form 2026 : The National Health Mission - District Health & Family Welfare Samity, South 24 Pargan"
   },
   {
    "id": "cfcc42723cce",
@@ -417,8 +353,40 @@
    "notice_url": "https://www.freejobalert.com/articles/psb-recruitment-2026-manager-senior-manager-3086094",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "Punjab & Sind Bank SO Recruitment 2026 Notification Out – Apply Online for 171 Manager, Senior Manager and More Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Da"
+  },
+  {
+   "id": "ff8701a12596",
+   "title": "RIMS Junior Residents Offline Form 2026",
+   "organization": "Regional Institute of Medical Sciences, Imphal, Manipur",
+   "state": "Manipur",
+   "state_code": "MN",
+   "vacancies": 48,
+   "qualification": "",
+   "last_date": "2026-12-15",
+   "apply_url": "http://www.rims.edu.in/",
+   "notice_url": "https://www.freejobalert.com/articles/rims-junior-residents-non-academic-recruitment-2026-3088258",
+   "source": "freejobalert",
+   "first_seen": null,
+   "updated": "2026-12-07",
+   "description": "RIMS Junior Residents Recruitment 2026 – Apply Offline for 48 Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabus St"
+  },
+  {
+   "id": "f86e120adca5",
+   "title": "ESIC Hospital Kolhapur Various Posts Walk-in 2026",
+   "organization": "Employees' State Insurance Corporation Hospital Kolhapur",
+   "state": "All India",
+   "state_code": "",
+   "vacancies": null,
+   "qualification": "",
+   "last_date": "2026-12-16",
+   "apply_url": "https://esic.gov.in",
+   "notice_url": "https://www.freejobalert.com/articles/esic-hospital-kolhapur-recruitment-2026-walkin-for-22-specialist-senior-resident-and-more-posts-3088215",
+   "source": "freejobalert",
+   "first_seen": null,
+   "updated": "2026-12-07",
+   "description": "ESIC Hospital Kolhapur Recruitment 2026 – Walkin for 22 Specialist, Senior Resident and More Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card"
   },
   {
    "id": "aee512bf37d4",
@@ -433,7 +401,7 @@
    "notice_url": "https://www.freejobalert.com/articles/gujarat-police-recruitment-2026-3082915",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "Gujarat Police LRD Recruitment 2026 Notification Out for 13,152 Constable, PSI and Other Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Res"
   },
   {
@@ -449,40 +417,24 @@
    "notice_url": "https://www.freejobalert.com/articles/itpo-recruitment-2026-apply-online-for-46-junior-steno-assistant-and-more-posts-3074441",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "ITPO Recruitment 2026 – Apply Online for 46 Junior Steno, Assistant and More Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer "
   },
   {
-   "id": "23f9f9219a3a",
-   "title": "SLPRB AP POlice Constable, SI, Driver Online Form 2026",
-   "organization": "State Level Police Recruitment Board Andhra Pradesh",
-   "state": "Andhra Pradesh",
-   "state_code": "AP",
-   "vacancies": 2197,
-   "qualification": "",
-   "last_date": "2026-12-16",
-   "apply_url": "https://slprb.ap.gov.in/",
-   "notice_url": "https://www.freejobalert.com/articles/slprb-ap-police-recruitment-2026-apply-online-for-2050-constbale-si-driver-and-more-posts-3067847",
-   "source": "freejobalert",
-   "first_seen": null,
-   "updated": "2026-12-06",
-   "description": "SLPRB AP Police Recruitment 2026 Notification Out - Apply Online for 2,197 Constable, SI, Driver and More Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Qu"
-  },
-  {
-   "id": "c856f0ef9b29",
-   "title": "ASRB ICAR Various Technical Assistant Posts Online Form 2026 (1393 Vacancy)",
-   "organization": "Agricultural Scientists Recruitment Board",
+   "id": "6dc849909cc7",
+   "title": "ASRB TA STA Recruitment 2026",
+   "organization": "Government of India",
    "state": "All India",
    "state_code": "",
    "vacancies": 1393,
    "qualification": "",
    "last_date": "2026-12-17",
-   "apply_url": "https://www.asrb.gov.in/",
-   "notice_url": "https://www.freejobalert.com/articles/asrb-recruitment-2026-apply-online-for-1393-posts-3080372",
-   "source": "freejobalert",
+   "apply_url": "https://www.indgovtjobs.in/2026/11/asrb-ta-sta-recruitment.html",
+   "notice_url": "https://www.indgovtjobs.in/2026/11/asrb-ta-sta-recruitment.html",
+   "source": "indgovtjobs",
    "first_seen": null,
-   "updated": "2026-12-06",
-   "description": "ASRB ICAR Recruitment 2026 – Apply Online for 1,393 Technical Assistant and Senior Technical Assistant Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz "
+   "updated": "2026-12-07",
+   "description": ""
   },
   {
    "id": "9d265e812578",
@@ -497,8 +449,24 @@
    "notice_url": "https://www.indgovtjobs.in/2026/12/dmrc-executive-it-recruitment.html",
    "source": "indgovtjobs",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": ""
+  },
+  {
+   "id": "cced3751a11e",
+   "title": "Hindu Rao Hospital Senior Resident Recruitment 2026",
+   "organization": "Government of India",
+   "state": "All India",
+   "state_code": "",
+   "vacancies": 67,
+   "qualification": "",
+   "last_date": "2026-12-17",
+   "apply_url": "https://www.mcdonline.nic.in",
+   "notice_url": "https://govtjobguru.in/jobs/hindu-rao-hospital-senior-resident-recruitment-2026/",
+   "source": "govtjobguru",
+   "first_seen": null,
+   "updated": "2026-12-07",
+   "description": "Hindu Rao Hospital Senior Resident Recruitment 2026 - Walk-in for 67 Posts Skip to content Hindu Rao Hospital Senior Resident Recruitment 2026 – Walk-in for 67 Posts Last Updated: 07 December 2026 Latest Update: Updated Author: Govt Job Guru Team Hindu Rao Hospital Senior Resident Walk-in Interview 2026 : The Municipal Corporation of Delhi - Hindu Rao Hospital & North DMC Medical College has publi"
   },
   {
    "id": "499b6f3f86b6",
@@ -513,7 +481,7 @@
    "notice_url": "https://www.freejobalert.com/articles/hrh-recruitment-2026-senior-resident-3088148",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "HRH Recruitment 2026: Walk-in for 67 Vacancies FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabus States FreeJobAlert Lat"
   },
   {
@@ -529,7 +497,7 @@
    "notice_url": "https://www.freejobalert.com/articles/petronet-lng-executive-and-non-executive-recruitment-2026-3086568",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "Petronet LNG Recruitment 2026 - Apply Online for MTS, Manager and Other Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key S"
   },
   {
@@ -545,8 +513,24 @@
    "notice_url": "https://www.indgovtjobs.in/2026/12/petronet-lng-recruitment.html",
    "source": "indgovtjobs",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": ""
+  },
+  {
+   "id": "af6df300feb9",
+   "title": "GMC Amritsar Senior Resident Recruitment 2026",
+   "organization": "Government of India",
+   "state": "All India",
+   "state_code": "",
+   "vacancies": 49,
+   "qualification": "",
+   "last_date": "2026-12-18",
+   "apply_url": "https://gmc.edu.in",
+   "notice_url": "https://govtjobguru.in/jobs/gmc-amritsar-senior-resident-recruitment-2026/",
+   "source": "govtjobguru",
+   "first_seen": null,
+   "updated": "2026-12-07",
+   "description": "GMC Amritsar Senior Resident Recruitment 2026 - Apply Online for 49 Posts Skip to content GMC Amritsar Senior Resident Recruitment 2026 – Apply Online for 49 Posts Last Updated: 07 December 2026 Latest Update: Updated Author: Govt Job Guru Team GMC Amritsar Senior Resident Online Form 2026 : The Government Medical College, Amritsar has published the recruitment notification (Advt No. 4540) on its "
   },
   {
    "id": "c509e66a4697",
@@ -561,7 +545,7 @@
    "notice_url": "https://www.freejobalert.com/articles/tnrd-village-panchayat-secretary-recruitment-2026-3084289",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "TNRD Village Panchayat Secretary Recruitment 2026 – Apply 1,999 Posts from December 4 for 10th Pass Jobs FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admi"
   },
   {
@@ -577,7 +561,7 @@
    "notice_url": "https://www.freejobalert.com/articles/tnrd-cuddalore-panchayat-secretary-recruitment-2026-apply-online-for-72-posts-3087932",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "TNRD Cuddalore Panchayat Secretary Recruitment 2026 – Apply Online for 72 Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key"
   },
   {
@@ -593,56 +577,8 @@
    "notice_url": "https://www.freejobalert.com/articles/tnrd-kallakurichi-panchayat-secretary-recruitment-2026-apply-online-for-49-posts-3088001",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "TNRD Kallakurichi Panchayat Secretary Recruitment 2026 – Apply Online for 49 Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer "
-  },
-  {
-   "id": "8a64b8af6b79",
-   "title": "TNRD Perambalur Village Panchayat Secretary Online Form 2026 (20 Vacancy)",
-   "organization": "Rural Development and Panchayat Raj Department, Perambalur District",
-   "state": "Tamil Nadu",
-   "state_code": "TN",
-   "vacancies": 20,
-   "qualification": "",
-   "last_date": "2026-12-18",
-   "apply_url": "https://www.tnrd.tn.gov.in",
-   "notice_url": "https://www.freejobalert.com/articles/tnrd-perambalur-village-panchayat-secretary-recruitment-2026-apply-online-for-20-posts-3087659",
-   "source": "freejobalert",
-   "first_seen": null,
-   "updated": "2026-12-06",
-   "description": "TNRD Perambalur Village Panchayat Secretary Recruitment 2026 – Apply Online for 20 Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results A"
-  },
-  {
-   "id": "39992ce7d52b",
-   "title": "TNRD Thiruvarur Village Panchayat Secretary Recruitment 2026",
-   "organization": "Government of India",
-   "state": "Tamil Nadu",
-   "state_code": "TN",
-   "vacancies": 55,
-   "qualification": "",
-   "last_date": "2026-12-18",
-   "apply_url": "https://www.tnrd.tn.gov.in/project/recruitment/Application_form_ps_Display.php",
-   "notice_url": "https://govtjobguru.in/jobs/tnrd-thiruvarur-village-panchayat-secretary-recruitment-2026/",
-   "source": "govtjobguru",
-   "first_seen": null,
-   "updated": "2026-12-06",
-   "description": "TNRD Thiruvarur Village Panchayat Secretary Recruitment 2026 - Apply Online for 55 Posts Skip to content TNRD Thiruvarur Village Panchayat Secretary Recruitment 2026 – Apply Online for 55 Posts Last Updated: 05 December 2026 Latest Update: Updated Author: Govt Job Guru Team TNRD Thiruvarur Village Panchayat Secretary Online Form 2026 : The Rural Development and Panchayat Raj Department, Thiruvarur"
-  },
-  {
-   "id": "b3421980baed",
-   "title": "TNRD Village Panchayat Secretary Recruitment 2026",
-   "organization": "Government of India",
-   "state": "Tamil Nadu",
-   "state_code": "TN",
-   "vacancies": 2060,
-   "qualification": "",
-   "last_date": "2026-12-18",
-   "apply_url": "https://tnrd.tn.gov.in/project/recruitment/Application_form_ps_Display.php",
-   "notice_url": "https://govtjobguru.in/jobs/tnrd-village-panchayat-secretary-recruitment-2026/",
-   "source": "govtjobguru",
-   "first_seen": null,
-   "updated": "2026-12-06",
-   "description": "TNRD Village Panchayat Secretary Recruitment 2026 - Apply Online for 2060 Posts Skip to content TNRD Village Panchayat Secretary Recruitment 2026 – Apply Online for 2060 Posts Last Updated: 04 December 2026 Latest Update: Updated Author: Govt Job Guru Team TNRD Village Panchayat Secretary Online Form 2026 : The Tamil Nadu Rural Development and Panchayat Department has published the recruitment not"
   },
   {
    "id": "026b64303f63",
@@ -657,8 +593,24 @@
    "notice_url": "https://www.freejobalert.com/articles/tnrd-villupuram-village-panchayat-secretary-recruitment-2026-3088025",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "TNRD Villupuram Village Panchayat Secretary Recruitment 2026 – Apply Online for 80 Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results A"
+  },
+  {
+   "id": "0879c526475f",
+   "title": "TNRD Virudhunagar Village Panchayat Secretary Recruitment 2026",
+   "organization": "Government of India",
+   "state": "Tamil Nadu",
+   "state_code": "TN",
+   "vacancies": 57,
+   "qualification": "",
+   "last_date": "2026-12-18",
+   "apply_url": "https://tnrd.tn.gov.in/project/recruitment/Application_form_ps_Display.php",
+   "notice_url": "https://govtjobguru.in/jobs/tnrd-virudhunagar-village-panchayat-secretary-recruitment-2026/",
+   "source": "govtjobguru",
+   "first_seen": null,
+   "updated": "2026-12-07",
+   "description": "TNRD Virudhunagar Village Panchayat Secretary Recruitment 2026 - Apply Online for 57 Posts Skip to content TNRD Virudhunagar Village Panchayat Secretary Recruitment 2026 – Apply Online for 57 Posts Last Updated: 07 December 2026 Latest Update: Updated Author: Govt Job Guru Team TNRD Virudhunagar Village Panchayat Secretary online Form 2026 : The Rural Development and Panchayat Raj Department Virud"
   },
   {
    "id": "dc051d2fb71f",
@@ -673,7 +625,7 @@
    "notice_url": "https://www.freejobalert.com/articles/dcpu-thanjavur-support-persons-recruitment-2026-3087856",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "DCPU Thanjavur Support Persons Recruitment 2026: 20 Posts, Apply Offline FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllab"
   },
   {
@@ -689,7 +641,7 @@
    "notice_url": "https://www.indgovtjobs.in/2026/10/nlc-india-limited-executive-recruitment.html",
    "source": "indgovtjobs",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": ""
   },
   {
@@ -705,7 +657,7 @@
    "notice_url": "https://www.freejobalert.com/articles/rcf-recruitment-2026-technician-trainee-junior-fireman-3085618",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "RCF Recruitment 2026 – Apply Online for 56 Technician Trainee and Equipment Attendant Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Result"
   },
   {
@@ -721,8 +673,24 @@
    "notice_url": "https://www.freejobalert.com/articles/sbi-rajbhasha-adhikari-recruitment-2026-3085826",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "SBI Rajbhasha Adhikari Recruitment 2026 Notification Out – Apply Online for 21 Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answe"
+  },
+  {
+   "id": "f1bd562dd9f9",
+   "title": "BEL Apprentice Walk-in 2026",
+   "organization": "Bharat Electronics Limited",
+   "state": "All India",
+   "state_code": "",
+   "vacancies": null,
+   "qualification": "",
+   "last_date": "2026-12-21",
+   "apply_url": "https://bel-india.in",
+   "notice_url": "https://www.freejobalert.com/articles/bel-apprentice-recruitment-2026-3088222",
+   "source": "freejobalert",
+   "first_seen": null,
+   "updated": "2026-12-07",
+   "description": "BEL Apprentice Recruitment 2026: 38 ITI & Other Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabus States FreeJobAl"
   },
   {
    "id": "601ae9fac254",
@@ -737,40 +705,40 @@
    "notice_url": "https://www.freejobalert.com/articles/coconut-development-board-recruitment-2026-apply-online-for-35-group-a-b-and-c-posts-3081351",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "Coconut Development Board Recruitment 2026 Notification Out - Apply Online for 35 Group A, B and C Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admi"
   },
   {
-   "id": "54af17a28d4d",
-   "title": "CSIR-CECRI Various Posts Walk-in Form 2026 (25 Vacancy)",
-   "organization": "CSIR - Central Electrochemical Research Institute",
+   "id": "990b7380610e",
+   "title": "ESIC ChennaiTeaching Faculty Recruitment 2026",
+   "organization": "Government of India",
    "state": "All India",
    "state_code": "",
-   "vacancies": 25,
+   "vacancies": 48,
    "qualification": "",
    "last_date": "2026-12-21",
-   "apply_url": "https://cecri.res.in/",
-   "notice_url": "https://www.freejobalert.com/articles/csir-cecri-recruitment-2026-fitter-electrician-plumber-3087747",
-   "source": "freejobalert",
+   "apply_url": "https://esic.gov.in",
+   "notice_url": "https://govtjobguru.in/jobs/esic-chennaiteaching-faculty-recruitment-2026/",
+   "source": "govtjobguru",
    "first_seen": null,
-   "updated": "2026-12-06",
-   "description": "CSIR-CECRI Recruitment 2026: Walk-in for 25 Vacancies FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabus States FreeJobAl"
+   "updated": "2026-12-07",
+   "description": "ESIC ChennaiTeaching Faculty Recruitment 2026 - Walk-in for 48 Posts Skip to content ESIC ChennaiTeaching Faculty Recruitment 2026 – Walk-in for 48 Posts Last Updated: 07 December 2026 Latest Update: Updated Author: Govt Job Guru Team ESIC Professor Associate Professor Assistant Professor Walk-in Interview 2026 : The Employees' State Insurance Corporation, ESIC Medical College and Hospital, K.K. N"
   },
   {
-   "id": "e329b4abbeb3",
-   "title": "DUSIB Various Posts Offline Form 2026 (42 Vacancy)",
-   "organization": "Delhi Urban Shelter Improvement Board",
-   "state": "Delhi",
-   "state_code": "DL",
-   "vacancies": 42,
+   "id": "dffb7f625baf",
+   "title": "NIT Meghalaya Recruitment 2026",
+   "organization": "Government of India",
+   "state": "Meghalaya",
+   "state_code": "ML",
+   "vacancies": null,
    "qualification": "",
    "last_date": "2026-12-21",
-   "apply_url": "http://delhishelterboard.in",
-   "notice_url": "https://www.freejobalert.com/articles/dusib-recruitment-2026-apply-offline-for-42-chief-engineer-superintending-engineer-and-more-posts-3087716",
-   "source": "freejobalert",
+   "apply_url": "https://www.indgovtjobs.in/2026/12/nit-meghalaya-recruitment.html",
+   "notice_url": "https://www.indgovtjobs.in/2026/12/nit-meghalaya-recruitment.html",
+   "source": "indgovtjobs",
    "first_seen": null,
-   "updated": "2026-12-06",
-   "description": "DUSIB Recruitment 2026 – Apply Offline for 42 Chief Engineer, Superintending Engineer and More Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Ca"
+   "updated": "2026-12-07",
+   "description": ""
   },
   {
    "id": "5b572f875e9a",
@@ -785,8 +753,24 @@
    "notice_url": "https://www.indgovtjobs.in/2026/12/central-coalfields-limited-apprentice.html",
    "source": "indgovtjobs",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": ""
+  },
+  {
+   "id": "2c45a6863f8f",
+   "title": "JKSSB Junior Engineer Online Form 2026",
+   "organization": "Jammu and Kashmir Services Selection Board",
+   "state": "Jammu and Kashmir",
+   "state_code": "JK",
+   "vacancies": 127,
+   "qualification": "",
+   "last_date": "2026-12-22",
+   "apply_url": "https://www.jkssb.nic.in",
+   "notice_url": "https://www.freejobalert.com/articles/jkssb-junior-engineer-recruitment-2026-3074735",
+   "source": "freejobalert",
+   "first_seen": null,
+   "updated": "2026-12-07",
+   "description": "JKSSB JE Recruitment 2026 Notification Out – Apply Online for 127 Junior Engineer Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results An"
   },
   {
    "id": "b39ad384ea62",
@@ -801,7 +785,7 @@
    "notice_url": "https://www.freejobalert.com/articles/nmdc-recruitment-2026-trade-apprentice-graduate-apprentice-3084483",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "NMDC Apprentice Recruitment 2026 Notification Out – Walkin for 247 Trade, Technician & Graduate Apprentice Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Q"
   },
   {
@@ -817,7 +801,7 @@
    "notice_url": "https://www.freejobalert.com/articles/upsc-cds-1-2027-notification-3086932",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "UPSC CDS 1 2027 Notification Out – Apply Online for 451 Vacancies FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabus Stat"
   },
   {
@@ -833,7 +817,7 @@
    "notice_url": "https://www.freejobalert.com/articles/upsc-nda-na-i-2027-notification-3086939",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "UPSC NDA & NA I 2027 Notification Out – Apply Online for 394 Vacancies FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabus"
   },
   {
@@ -849,24 +833,8 @@
    "notice_url": "https://www.freejobalert.com/articles/aiims-bibinagar-recruitment-2026-apply-online-for-63-senior-resident-and-senior-demonstrator-posts-3087977",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "AIIMS Bibinagar Recruitment 2026 – Apply Online for 63 Senior Resident and Senior Demonstrator Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Ca"
-  },
-  {
-   "id": "1fe838cc4628",
-   "title": "University of Delhi Non Teaching Recruitment 2026",
-   "organization": "Government of India",
-   "state": "Delhi",
-   "state_code": "DL",
-   "vacancies": 112,
-   "qualification": "",
-   "last_date": "2026-12-23",
-   "apply_url": "https://www.indgovtjobs.in/2026/12/university-of-delhi-non-teaching.html",
-   "notice_url": "https://www.indgovtjobs.in/2026/12/university-of-delhi-non-teaching.html",
-   "source": "indgovtjobs",
-   "first_seen": null,
-   "updated": "2026-12-06",
-   "description": ""
   },
   {
    "id": "079e9f02817d",
@@ -881,7 +849,7 @@
    "notice_url": "https://www.freejobalert.com/articles/rbi-grade-a-recruitment-notification-2026-3086126",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "RBI Grade A Recruitment 2026 – Notification Out, Apply Online for 40 Officer Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer "
   },
   {
@@ -897,7 +865,7 @@
    "notice_url": "https://www.freejobalert.com/articles/collectorate-khagaria-pds-dealer-fair-price-shop-recruitment-2026-3087816",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "Collectorate, Khagaria PDS Dealer (Fair Price Shop) Recruitment 2026: 83 Posts, Apply Offline FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Resu"
   },
   {
@@ -913,7 +881,7 @@
    "notice_url": "https://www.freejobalert.com/articles/dm-khagaria-public-distribution-system-dealer-recruitment-2026-3087822",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "DM Khagaria Public Distribution System Dealer Recruitment 2026: 48 Posts, Apply Offline FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results An"
   },
   {
@@ -929,7 +897,7 @@
    "notice_url": "https://www.freejobalert.com/articles/uksssc-recruitment-2026-uttarakhand-constable-civil-police-3082036",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "UKSSSC Constable Recruitment 2026 – Apply Online for 1694 Fireman, Forest Guard and More Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Res"
   },
   {
@@ -945,8 +913,24 @@
    "notice_url": "https://www.indgovtjobs.in/2026/12/high-court-of-kerala-assistant.html",
    "source": "indgovtjobs",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": ""
+  },
+  {
+   "id": "8a522a9c08ed",
+   "title": "JK Bank Apprentice Recruitment 2026",
+   "organization": "Government of India",
+   "state": "All India",
+   "state_code": "",
+   "vacancies": 614,
+   "qualification": "",
+   "last_date": "2026-12-26",
+   "apply_url": "https://www.apprenticeshipindia.gov.in/candidate-login",
+   "notice_url": "https://govtjobguru.in/jobs/jk-bank-apprentice-jobs-2026/",
+   "source": "govtjobguru",
+   "first_seen": null,
+   "updated": "2026-12-07",
+   "description": "JK Bank Apprentice Recruitment 2026 - Apply Online for 614 Posts Skip to content JK Bank Apprentice Recruitment 2026 – Apply Online for 614 Posts Last Updated: 07 December 2026 Latest Update: Updated Author: Govt Job Guru Team JK Bank Apprentice Online Form 2026 : The Jammu & Kashmir Bank Limited has published the recruitment notification (Advt No. JKB/HR/Rectt/2026-523) on its official website. h"
   },
   {
    "id": "a1fcf3fe023e",
@@ -961,24 +945,8 @@
    "notice_url": "https://www.freejobalert.com/articles/nhpc-trainee-engineer-recruitment-2026-3084247",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "NHPC Trainee Engineer Recruitment 2026, 205 Vacancies, Notification PDF Out, Apply Online FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results "
-  },
-  {
-   "id": "eb52be24a5f6",
-   "title": "NHPC Trainee Officer Online Form 2026 (44 Vacancy)",
-   "organization": "National Hydroelectric Power Corporation",
-   "state": "All India",
-   "state_code": "",
-   "vacancies": 44,
-   "qualification": "",
-   "last_date": "2026-12-26",
-   "apply_url": "https://www.freejobalert.com/articles/nhpc-trainee-officer-recruitment-2026-3084348",
-   "notice_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795585942_2973.pdf",
-   "source": "freejobalert",
-   "first_seen": null,
-   "updated": "2026-12-06",
-   "description": "NHPC Trainee Officer Recruitment 2026 – Apply Online for 44 HR, PR and Law Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Ke"
   },
   {
    "id": "9f0a96ac1c9b",
@@ -993,8 +961,40 @@
    "notice_url": "https://www.freejobalert.com/articles/district-programme-officer-mahoba-anganwadi-worker-recruitment-2026-3088160",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "Programme Officer, Mahoba Anganwadi Worker Recruitment 2026 FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabus States Fre"
+  },
+  {
+   "id": "303957846e66",
+   "title": "Indian Coast Guard Assistant Commandant Online Form 2026 (170 Vacancy)",
+   "organization": "Indian Coast Guard",
+   "state": "All India",
+   "state_code": "",
+   "vacancies": 170,
+   "qualification": "",
+   "last_date": "2026-12-27",
+   "apply_url": "https://www.freejobalert.com/articles/indian-coast-guard-assistant-commandant-recruitment-2026-3088228",
+   "notice_url": "https://www.freejobalert.com/articles/indian-coast-guard-assistant-commandant-recruitment-2026-3088228",
+   "source": "freejobalert",
+   "first_seen": null,
+   "updated": "2026-12-07",
+   "description": "Indian Coast Guard Assistant Commandant Recruitment 2026 FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabus States FreeJo"
+  },
+  {
+   "id": "1acc6ff50602",
+   "title": "WBPSC LDA Recruitment 2026",
+   "organization": "Government of India",
+   "state": "West Bengal",
+   "state_code": "WB",
+   "vacancies": 270,
+   "qualification": "",
+   "last_date": "2026-12-27",
+   "apply_url": "https://psc.wb.gov.in/",
+   "notice_url": "https://govtjobguru.in/jobs/wbpsc-lda-recruitment-2026/",
+   "source": "govtjobguru",
+   "first_seen": null,
+   "updated": "2026-12-07",
+   "description": "WBPSC LDA Recruitment 2026 - Apply Online for 270 Livestock Development Assistant Posts Skip to content WBPSC LDA Recruitment 2026 – Apply Online for 270 Livestock Development Assistant Posts Last Updated: 07 December 2026 Latest Update: Updated Author: Govt Job Guru Team WBPSC LDA Online Form 2026 : The Public Service Commission, West Bengal has published the recruitment notification (Advt No. 23"
   },
   {
    "id": "a08541bd1703",
@@ -1009,7 +1009,7 @@
    "notice_url": "https://www.freejobalert.com/articles/bhel-engineer-executive-supervisor-trainee-recruitment-2026-27-3083737",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "BHEL Trainee Recruitment 2027 - 415 Engineer, Executive and Supervisor Trainee posts, Apply Online FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card"
   },
   {
@@ -1025,7 +1025,7 @@
    "notice_url": "https://www.indgovtjobs.in/2026/11/npc-technical-assistant-recruitment.html",
    "source": "indgovtjobs",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": ""
   },
   {
@@ -1041,7 +1041,7 @@
    "notice_url": "https://www.freejobalert.com/articles/pspcl-lineman-apprentice-recruitment-2026-3085749",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "PSPCL Apprentice Recruitment 2026 Notification Out - Apply Online for 2500 Lineman Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results A"
   },
   {
@@ -1057,24 +1057,8 @@
    "notice_url": "https://www.freejobalert.com/articles/rrc-northern-railway-sports-quota-recruitment-2026-3085560",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "RRC Northern Railway Sports Quota Recruitment 2026 - Apply Online for 21 Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key "
-  },
-  {
-   "id": "cc4fafedc2cf",
-   "title": "UKSSSC Constable Recruitment 2026",
-   "organization": "Government of India",
-   "state": "Uttarakhand",
-   "state_code": "UK",
-   "vacancies": 1694,
-   "qualification": "",
-   "last_date": "2026-12-30",
-   "apply_url": "https://sssc.uk.gov.in/",
-   "notice_url": "https://govtjobguru.in/jobs/uksssc-constable-recruitment-2026/",
-   "source": "govtjobguru",
-   "first_seen": null,
-   "updated": "2026-12-06",
-   "description": "UKSSSC Constable Recruitment 2026 - Apply Online for 1694 Constable, Fireman & Other Posts Skip to content UKSSSC Constable Recruitment 2026 – Apply Online for 1694 Constable, Fireman & Other Posts Last Updated: 04 December 2026 Latest Update: Updated Author: Govt Job Guru Team UKSSSC Constable Online Form 2026 : The Uttarakhand Subordinate Service Selection Commission has published the recruitmen"
   },
   {
    "id": "ef9510ad868e",
@@ -1089,40 +1073,8 @@
    "notice_url": "https://www.freejobalert.com/articles/bhel-recruitment-2026-medical-officer-gdmo-3085539",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "BHEL Recruitment 2026: 33 Vacancies, Apply Online FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabus States FreeJobAlert "
-  },
-  {
-   "id": "49f743466a7c",
-   "title": "BPSC AEDO Recruitment 2026",
-   "organization": "Government of India",
-   "state": "All India",
-   "state_code": "",
-   "vacancies": 935,
-   "qualification": "",
-   "last_date": "2026-12-31",
-   "apply_url": "https://www.indgovtjobs.in/2026/11/bpsc-aedo-recruitment.html",
-   "notice_url": "https://www.indgovtjobs.in/2026/11/bpsc-aedo-recruitment.html",
-   "source": "indgovtjobs",
-   "first_seen": null,
-   "updated": "2026-12-06",
-   "description": ""
-  },
-  {
-   "id": "0373c4edd93f",
-   "title": "BSF LDCE SI Online Form 2026 (1167 Vacancy)",
-   "organization": "Directorate General Border Security Force",
-   "state": "All India",
-   "state_code": "",
-   "vacancies": 1167,
-   "qualification": "",
-   "last_date": "2026-12-31",
-   "apply_url": "https://bsf.mha.gov.in",
-   "notice_url": "https://www.freejobalert.com/articles/bsf-recruitment-2026-sub-inspector-gd-3080239",
-   "source": "freejobalert",
-   "first_seen": null,
-   "updated": "2026-12-06",
-   "description": "BSF LDCE SI Recruitment 2026 Notification Out – Apply Online for 1167 Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syl"
   },
   {
    "id": "b8dfb38e246f",
@@ -1137,8 +1089,8 @@
    "notice_url": "https://www.freejobalert.com/articles/hpsebl-apprentice-recruitment-2026-3087924",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
-   "description": "HPSEBL Apprentice Recruitment 2026 - Apply Online for 110 Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabus States"
+   "updated": "2026-12-07",
+   "description": "HPSEBL Apprentice Recruitment 2026 - 110 Vacancies, Rs. 12,300 Stipend FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabus"
   },
   {
    "id": "ba14a1e6be36",
@@ -1153,7 +1105,7 @@
    "notice_url": "https://www.freejobalert.com/articles/indian-army-sports-quota-recruitment-2026-3083916",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "Indian Army Sports Quota Recruitment 2026 - Apply Offline for Havildar and Naib Subedar Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Resu"
   },
   {
@@ -1169,7 +1121,7 @@
    "notice_url": "https://www.freejobalert.com/articles/regional-ayurvedic-and-unani-officer-ballia-recruitment-2026-yoga-3088144",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "Regional Ayurvedic and Unani Officer, Ballia Recruitment 2026: 26 Posts, Offline Form FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answ"
   },
   {
@@ -1185,7 +1137,7 @@
    "notice_url": "https://moef.gov.in/storage/tender/1793341111.pdf",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "MoEFCC Recruitment 2026 – Apply Online for 81 ADGF, DDGF and More Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabu"
   },
   {
@@ -1201,7 +1153,7 @@
    "notice_url": "https://www.freejobalert.com/articles/nst-recruitment-2027-assistant-stenographer-3087782",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "NST Recruitment 2027: 20 Vacancies, Apply Online FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabus States FreeJobAlert L"
   },
   {
@@ -1217,8 +1169,24 @@
    "notice_url": "https://www.freejobalert.com/articles/cihts-recruitment-2027-ldc-staff-car-driver-udc-3087852",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "CIHTS Recruitment 2027: 45 Vacancies, Apply Online FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Syllabus States FreeJobAlert"
+  },
+  {
+   "id": "6a76226dc33e",
+   "title": "IIAP Recruitment 2026",
+   "organization": "Indian Institute of Astrophysics (IIA)",
+   "state": "All India",
+   "state_code": "",
+   "vacancies": 6,
+   "qualification": "",
+   "last_date": "2027-01-04",
+   "apply_url": "https://www.iiap.res.in/iia_jobs/?q=job_postings",
+   "notice_url": "https://www.indgovtjobs.in/2026/12/iiap-recruitment.html",
+   "source": "indgovtjobs",
+   "first_seen": null,
+   "updated": "2026-12-07",
+   "description": "IIAP Recruitment 2026 - Apply Online for Officer, Assistant & Clerk Posts | Last Date 04-01-2027 skip to main | skip to sidebar No Exam Jobs Employment News Menu Home Govt Jobs Railway Jobs Bank Jobs PSU Jobs Fresher Jobs Graduate Jobs State Govt Jobs Government Jobs Bank Jobs Railway Jobs Public Sector Company Jobs 10th 12th Pass Govt Jobs Employment News State wise Govt Jobs Degree Govt Jobs Eng"
   },
   {
    "id": "e281256bf342",
@@ -1233,24 +1201,24 @@
    "notice_url": "https://www.freejobalert.com/articles/nlc-nurse-and-paramedics-recruitment-2027-3087920",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "NLC Nurse and Paramedics Recruitment 2027 – Apply Online for 56 Male Nursing Assistant, Lab Technician and More Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Da"
   },
   {
-   "id": "9dca1576d21e",
-   "title": "UP Police Sub Inspector SI Bharti 2026",
-   "organization": "Government of India",
+   "id": "2b38b336bea7",
+   "title": "UP Police SI Online Form 2027 (1668 Vacancies)",
+   "organization": "Uttar Pradesh Police Recruitment and Promotion Board",
    "state": "Uttar Pradesh",
    "state_code": "UP",
    "vacancies": 1668,
    "qualification": "",
    "last_date": "2027-01-04",
-   "apply_url": "https://www.upprpb.in/#/auth/landing",
-   "notice_url": "https://govtjobguru.in/jobs/up-police-sub-inspector-si-bharti-2026/",
-   "source": "govtjobguru",
+   "apply_url": "https://uppbpb.gov.in/",
+   "notice_url": "https://www.freejobalert.com/articles/up-police-si-recruitment-2026-3087587",
+   "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
-   "description": "UP Police Sub Inspector SI Bharti 2026 - Apply Online for 1668 Posts Skip to content UP Police Sub Inspector SI Bharti 2026 – Apply Online for 1668 Posts Last Updated: 05 December 2026 Latest Update: Updated Author: Govt Job Guru Team UP Police Sub Inspector SI Online Form 2026 : The Uttar Pradesh Police Recruitment and Promotion Board has published the recruitment notification (Advt No. PRPB-B (S"
+   "updated": "2026-12-07",
+   "description": "UP Police SI Recruitment 2026 Notification Out for 1668 Posts - Apply Online FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Key Sy"
   },
   {
    "id": "1ddc19c2f5b6",
@@ -1265,24 +1233,8 @@
    "notice_url": "https://www.indgovtjobs.in/2026/12/heavy-water-board-recruitment.html",
    "source": "indgovtjobs",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": ""
-  },
-  {
-   "id": "712b60a998dc",
-   "title": "TNPSC CTSE Non Interview II Notification 2026",
-   "organization": "Government of India",
-   "state": "Tamil Nadu",
-   "state_code": "TN",
-   "vacancies": 1166,
-   "qualification": "",
-   "last_date": "2027-01-06",
-   "apply_url": "https://tnpsc.gov.in/",
-   "notice_url": "https://govtjobguru.in/jobs/tnpsc-ctse-non-interview-ii-notification-2026/",
-   "source": "govtjobguru",
-   "first_seen": null,
-   "updated": "2026-12-06",
-   "description": "TNPSC CTSE Non Interview II Notification 2026 - Apply Online for 1166 AE, Tester Chemical & other Posts Skip to content TNPSC CTSE Non Interview II Notification 2026 – Apply Online for 1166 AE, Tester Chemical & other Posts Last Updated: 04 December 2026 Latest Update: Updated Author: Govt Job Guru Team TNPSC CTSE Non Interview II Online Form 2026 : The Tamil Nadu Public Service Commission has pub"
   },
   {
    "id": "b0894b72e9cc",
@@ -1297,23 +1249,23 @@
    "notice_url": "https://www.freejobalert.com/articles/crpf-asi-steno-head-constable-recruitment-2026-3087638",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "CRPF ASI Stenographer and Head Constable Ministerial Recruitment 2026 – Apply Offline for 30 Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card"
   },
   {
-   "id": "8f921bfc1f79",
-   "title": "Eastern Railway Sports Quota Recruitment 2027",
+   "id": "4018b308446f",
+   "title": "India Seeds Recruitment 2026",
    "organization": "Government of India",
    "state": "All India",
    "state_code": "",
-   "vacancies": 60,
+   "vacancies": 177,
    "qualification": "",
    "last_date": "2027-01-08",
-   "apply_url": "https://www.indgovtjobs.in/2026/12/eastern-railway-sports-quota.html",
-   "notice_url": "https://www.indgovtjobs.in/2026/12/eastern-railway-sports-quota.html",
+   "apply_url": "https://www.indgovtjobs.in/2026/12/india-seeds-recruitment.html",
+   "notice_url": "https://www.indgovtjobs.in/2026/12/india-seeds-recruitment.html",
    "source": "indgovtjobs",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": ""
   },
   {
@@ -1329,7 +1281,7 @@
    "notice_url": "https://www.freejobalert.com/articles/national-seeds-corporation-trainee-recruitment-2026-3087600",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "National Seeds Corporation Trainee Recruitment 2026 – Apply Online for 177 Management Trainee, Junior Officer and Other Posts FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest"
   },
   {
@@ -1345,8 +1297,40 @@
    "notice_url": "https://aiimsbhubaneswar.nic.in/wp-content/uploads/2026/12/Eligibility-status-applicants_-deputation-posts.pdf",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "AIIMS Bhubaneswar Eligibility Status 2026 Out - Download Medical Superintendent, Registrar & Other Posts PDF FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz "
+  },
+  {
+   "id": "a98732fe271d",
+   "title": "AIIMS Bibinagar Senior Resident Recruitment 2026",
+   "organization": "Government of India",
+   "state": "All India",
+   "state_code": "",
+   "vacancies": 63,
+   "qualification": "",
+   "last_date": null,
+   "apply_url": "https://aiimsbibinagar.edu.in/",
+   "notice_url": "https://govtjobguru.in/jobs/aiims-bibinagar-senior-resident-recruitment-2026/",
+   "source": "govtjobguru",
+   "first_seen": null,
+   "updated": "2026-12-07",
+   "description": "AIIMS Bibinagar Senior Resident Recruitment 2026 - Apply Online for 63 Posts Skip to content AIIMS Bibinagar Senior Resident Recruitment 2026 – Apply Online for 63 Posts Last Updated: 07 December 2026 Latest Update: Updated Author: Govt Job Guru Team AIIMS Bibinagar Senior Resident Online Form 2026 : The All India Institute of Medical Sciences, Bibinagar, Hyderabad has published the recruitment no"
+  },
+  {
+   "id": "1a27c3aa49af",
+   "title": "GPSSB Gram Sevak Response Sheet 2026",
+   "organization": "Government of India",
+   "state": "All India",
+   "state_code": "",
+   "vacancies": null,
+   "qualification": "",
+   "last_date": null,
+   "apply_url": "https://www.freejobalert.com/articles/gpssb-gram-sevak-response-sheet-2026-3088202",
+   "notice_url": "https://gpssb.gujarat.gov.in/writereaddata/Portal/EventActivity/93/1559_1_1_GS_REPONSE_SHEET_ADVT.pdf",
+   "source": "freejobalert",
+   "first_seen": null,
+   "updated": "2026-12-07",
+   "description": "GPSSB Gram Sevak Response Sheet 2026 Out - Download CBRT Response Sheet (Advt 03/2026-27) FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results "
   },
   {
    "id": "7f5cef12c56e",
@@ -1361,8 +1345,40 @@
    "notice_url": "https://cetonline.karnataka.gov.in/keawebentry456/pgayush2026/PGNEET_AYUSH_ALLOT_2026_R2_prov_04122026kannada.pdf",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "Karnataka PG AYUSH Round 2 Provisional Allotment 2026 Out - Check Final List PDF FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer Ke"
+  },
+  {
+   "id": "1df765b74b09",
+   "title": "Kurukshetra University Date Sheet 2026 Out",
+   "organization": "Government of India",
+   "state": "All India",
+   "state_code": "",
+   "vacancies": null,
+   "qualification": "",
+   "last_date": null,
+   "apply_url": "https://kuk.ac.in/",
+   "notice_url": "https://www.freejobalert.com/articles/kurukshetra-university-date-sheet-2026-out-download-pg-exam-dates-online-3088244",
+   "source": "freejobalert",
+   "first_seen": null,
+   "updated": "2026-12-07",
+   "description": "Kurukshetra University Date Sheet 2026 Out - Download PG Exam Dates Online @ kuk.ac.in FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Ans"
+  },
+  {
+   "id": "3714a9695cda",
+   "title": "Punjabi University Patiala Date Sheet 2026 Out",
+   "organization": "Government of India",
+   "state": "All India",
+   "state_code": "",
+   "vacancies": null,
+   "qualification": "",
+   "last_date": null,
+   "apply_url": "https://www.punjabiuniversity.ac.in/",
+   "notice_url": "https://www.freejobalert.com/articles/punjabi-university-patiala-date-sheet-2026-out-check-bcom-and-ma-exam-schedule-online-3088207",
+   "source": "freejobalert",
+   "first_seen": null,
+   "updated": "2026-12-07",
+   "description": "Punjabi University Patiala Date Sheet 2026 Out - Check B.Com and M.A Exam Schedule Online @ punjabiuniversity.ac.in FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Dail"
   },
   {
    "id": "2919741aeb7f",
@@ -1377,7 +1393,7 @@
    "notice_url": "https://govtjobguru.in/jobs/up-anganwadi-bharti-2024/",
    "source": "govtjobguru",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "UP Anganwadi Bharti 2026 - 2357 Vacancies Skip to content UP Anganwadi Bharti 2026 – 2357 Vacancies Last Updated: 06 December 2026 Latest Update: Updated Author: Govt Job Guru Team UP Anganwadi Online Form 2026 : The Uttar Pradesh District Program Officer has published the recruitment notification on its official website. https://upanganwadibharti.in/ The notification is for the recruitment of 235"
   },
   {
@@ -1393,7 +1409,7 @@
    "notice_url": "https://www.freejobalert.com/articles/uttarakhand-board-10th-and-12th-practical-exam-schedule-2027-3088049",
    "source": "freejobalert",
    "first_seen": null,
-   "updated": "2026-12-06",
+   "updated": "2026-12-07",
    "description": "Uttarakhand Board 10th, 12th Practical Exam Schedule 2027 Out - Check Exam Schedule FreeJobAlert.Com Government Jobs | Results | Admit Cards Login Register free Jobs by category: All India Govt Jobs State Govt Jobs Bank Jobs Teaching Jobs Engineering Jobs Railway Jobs Police/Defence Jobs AP AS BR CG DL GJ HP HR JH KA KL MH MP OD PB RJ TN TS UK UP WB Latest Jobs Daily Quiz Admit Card Results Answer"
   }
  ]
