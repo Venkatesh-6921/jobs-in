@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11T16:51:04+00:00",
- "count": 91,
+ "generated": "2026-12-12T15:51:54+00:00",
+ "count": 90,
  "with_closing_date": 82,
- "closing_date_coverage_pct": 90.1,
+ "closing_date_coverage_pct": 91.1,
  "fetched": 100,
- "kept": 91,
- "duplicates_merged": 9,
- "dropped_expired": 0,
+ "kept": 90,
+ "duplicates_merged": 7,
+ "dropped_expired": 3,
  "sources": {
   "sarkariresult": 0,
   "freejobalert": 60,
@@ -16,5 +16,5 @@
  "source_errors": {
   "sarkariresult": "HTTP 403"
  },
- "elapsed_seconds": 76.7
+ "elapsed_seconds": 76.4
 }
