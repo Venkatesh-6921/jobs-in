@@ -191,8 +191,12 @@ cannot be read at all.
 Adding a source is about ten lines. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ```bash
-python -m pytest -q
+python scripts/check.py
 ```
+
+That runs the test suite and checks the committed dataset against its own
+metadata (counts, unique ids, closing-date coverage, per-source counts). It
+exits non-zero if either half fails. To run only the tests: `python -m pytest -q`.
 
 ## License
 
