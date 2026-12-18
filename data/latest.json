@@ -1,20 +1,20 @@
 {
- "generated": "2026-12-17T07:33:16+00:00",
- "count": 87,
- "with_closing_date": 79,
- "closing_date_coverage_pct": 90.8,
- "fetched": 103,
- "kept": 87,
- "duplicates_merged": 14,
- "dropped_expired": 2,
+ "generated": "2026-12-18T06:56:27+00:00",
+ "count": 79,
+ "with_closing_date": 71,
+ "closing_date_coverage_pct": 89.9,
+ "fetched": 102,
+ "kept": 79,
+ "duplicates_merged": 17,
+ "dropped_expired": 6,
  "sources": {
   "sarkariresult": 0,
   "freejobalert": 60,
   "govtjobguru": 14,
-  "indgovtjobs": 29
+  "indgovtjobs": 28
  },
  "source_errors": {
   "sarkariresult": "HTTP 403"
  },
- "elapsed_seconds": 79.0
+ "elapsed_seconds": 77.9
 }
