@@ -159,14 +159,14 @@ so.
 | | |
 | --- | --- |
 | Live vacancies | **84** |
-| With a closing date | **75** (89.3%) |
-| With a vacancy count | **68** |
-| With a direct recruiter link | **76** |
-| Duplicates merged | **13** |
-| Expired rows dropped | **7** |
-| Sources reached | freejobalert 60, govtjobguru 13, indgovtjobs 31, sarkariresult 0 |
+| With a closing date | **79** (94.0%) |
+| With a vacancy count | **74** |
+| With a direct recruiter link | **75** |
+| Duplicates merged | **17** |
+| Expired rows dropped | **6** |
+| Sources reached | freejobalert 60, govtjobguru 9, indgovtjobs 38, sarkariresult 0 |
 
-Last refreshed: `2026-12-21T07:36:49+00:00`
+Last refreshed: `2026-12-22T07:45:47+00:00`
 <!-- stats:end -->
 
 This table is rewritten by the daily refresh from `data/jobs.json`, so it
